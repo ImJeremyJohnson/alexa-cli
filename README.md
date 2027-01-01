@@ -34,7 +34,7 @@ Pick one of three routes. Each gives the same `alexa` binary, and `alexa version
 
 ### Go
 
-Requires Go 1.23 or newer. The module has no dependencies outside the standard library. `go.mod` names Go 1.27.4 as its toolchain, so Go downloads that release for the build. It has fixes for security bugs in the HTTP and TLS packages of earlier 1.27 releases.
+Requires Go 1.23 or newer. The module has no dependencies outside the standard library. `go.mod` names Go 1.27.5 as its toolchain, so Go downloads that release for the build. It has fixes for security bugs in the HTTP and TLS packages of earlier 1.27 releases.
 
 ```sh
 go install github.com/itsjeremyjohnson/alexa-cli/cmd/alexa@latest
